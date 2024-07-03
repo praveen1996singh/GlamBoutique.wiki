@@ -18,24 +18,24 @@ To achieve above project structure used below commands:
        mkdir -p docs
     ### Create placeholder files to ensure directories are tracked by Git:
       touch backend/config-server/.gitkeep
-touch backend/discovery-server/.gitkeep
-touch backend/api-gateway/.gitkeep
-touch backend/user-service/.gitkeep
-touch backend/product-service/.gitkeep
-touch backend/order-service/.gitkeep
-touch backend/inventory-service/.gitkeep
-touch backend/cart-service/.gitkeep
-touch backend/payment-service/.gitkeep
-touch backend/notification-service/.gitkeep
-touch backend/review-service/.gitkeep
-touch frontend/glamboutique-ui/.gitkeep
-touch docker/docker-compose.yml
-touch docker/Dockerfiles/.gitkeep
-touch kubernetes/deployment/.gitkeep
-touch kubernetes/services/.gitkeep
-touch monitoring/elk/.gitkeep
-touch monitoring/prometheus/.gitkeep
-touch docs/README.md
+      touch backend/discovery-server/.gitkeep
+      touch backend/api-gateway/.gitkeep
+      touch backend/user-service/.gitkeep
+      touch backend/product-service/.gitkeep
+      touch backend/order-service/.gitkeep
+      touch backend/inventory-service/.gitkeep
+      touch backend/cart-service/.gitkeep
+      touch backend/payment-service/.gitkeep
+      touch backend/notification-service/.gitkeep
+      touch backend/review-service/.gitkeep
+      touch frontend/glamboutique-ui/.gitkeep
+      touch docker/docker-compose.yml
+      touch docker/Dockerfiles/.gitkeep
+      touch kubernetes/deployment/.gitkeep
+      touch kubernetes/services/.gitkeep
+      touch monitoring/elk/.gitkeep
+      touch monitoring/prometheus/.gitkeep
+      touch docs/README.md
 ##  Step 3: Add, Commit, and Push to GitHub
 
    ### Stage the files for commit:
